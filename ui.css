@@ -1,0 +1,21 @@
+#menu {
+    width: 25%;
+    height: 100%;
+    padding: 1;
+}
+
+#output {
+    width: 75%;
+    height: 100%;
+}
+
+#log {
+    height: 40%;
+    border: solid green;
+    padding: 1;
+}
+
+DataTable {
+    height: 60%;
+    border: solid blue;
+}

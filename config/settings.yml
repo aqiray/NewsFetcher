@@ -1,0 +1,4 @@
+# config/settings.yml
+timezone: "UTC"
+sem_limit: 10   # async download limits
+days: 3 # last 3 days

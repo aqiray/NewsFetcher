@@ -1,0 +1,7 @@
+feedparser
+httpx
+trafilatura
+beautifulsoup4
+typer
+textual
+PyYAML

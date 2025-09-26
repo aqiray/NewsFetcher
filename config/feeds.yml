@@ -1,0 +1,16 @@
+# config/feeds.yml
+sources:
+  - name: Alpha News
+    url: https://alpha.example.org/rss/world.xml  
+
+  - name: Beta Times
+    url: https://beta.example.org/rss/technology.xml  
+
+  - name: Gamma Daily
+    url: https://gamma.example.org/rss/business.xml  
+
+  - name: Delta Journal
+    url: https://delta.example.org/rss/topstories.xml  
+
+  - name: Omega Wire
+    url: https://omega.example.org/rss/frontpage.xml  
